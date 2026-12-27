@@ -1,0 +1,79 @@
+# Pachi Para 14 (PS2) - English Translation Patch v1.0
+
+English fan translation for **Pachi Para 14: Kaze to Kumo to Super Umi in Okinawa** (パチパラ14 風と雲とスーパー海IN沖縄, PlayStation 2, Irem, `SLPS-25787`): the Super Sea Story in Okinawa pachinko simulator and the story game *Pachi-Pro Chronicles 6: Passion*.
+
+**This is an AI translation (AI + MTL).** The text was translated from the Japanese by an AI and no person has checked every line, so expect some mistakes.
+
+| | |
+|---|---|
+| ![Pachinko machine settings](screenshots/1-machine-settings.png) | ![Story scene](screenshots/2-story.png) |
+| ![Pamphlets](screenshots/4-pamphlets.png) | ![Subtitled video](screenshots/5-video.png) |
+
+## Download
+
+Get `PachiPara14-EN-v1.0.xdelta` from the [releases page](https://github.com/jadekitten/pachi-para-14-en/releases/latest).
+
+## What's translated
+
+- **All text:** story, choices, menus, items, help, name entry and memory card messages (over 23,000 lines).
+- **Pictures:** menus, notebooks, signs, maps, help pages, pamphlets, the button guide and the loading screen.
+- **All nine videos:** English subtitles for speech, and English titles, captions and staff rolls.
+- **Letters that fit:** English letters have natural widths, lines break between words, and long messages continue on a new page.
+- **Name entry** opens on the ABC page. A typed name can have up to 4 letters for each part, as in the original.
+
+The Japanese voices are unchanged.
+
+## Hidden test shops
+
+The developers left test shops on the disc, and the finished game never opens them. This patch adds a way in:
+
+| Where | What to do | What opens |
+|---|---|---|
+| Shop or food counter | Hold **L1** while you start talking | Sample Shop 1 |
+| Barber | Hold **L1** while you choose the cut | Sample Shop 2 |
+| Car shop | Hold **L1**, **R1**, **L2** or **R2** as it opens | Car Shop Test 0, 1, 2 or 3 |
+
+Save first: these shops were never meant for players. There is also text for a "Nail Edit Menu", but the part of the program that runs it is not on the disc, so it can't be brought back.
+
+## What you need
+
+Your own copy of the Japanese disc as an `.iso`:
+
+| | Size in bytes | MD5 | SHA-256 |
+|---|---|---|---|
+| Japanese original | 3,712,548,864 | `3772f57c6eb63a065c4455918531c07a` | `15e2c0d0d8bfa35b0828cbf57bfd4519fc170ddfa6c2befe312033e1e99dd319` |
+| After patching | 3,712,548,864 | `83a4a1f8b6b757e19c6a307b1980ca06` | `5db702c39513baac973db3ddd1451c66e8e75fb14383018572148415e53c8693` |
+
+## How to patch
+
+Keep your original file; the patch makes a new one. You need about 4 GB of free space.
+
+- **With a window:** open [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases), choose the Japanese disc as the original file and `PachiPara14-EN-v1.0.xdelta` as the patch, then apply.
+- **Command line:**
+  ```
+  xdelta3 -d -s "Pachi Para 14 - Kaze to Kumo to Super Umi in Okinawa (Japan).iso" "PachiPara14-EN-v1.0.xdelta" "Pachi Para 14 (English) v1.0.iso"
+  ```
+
+Start the game from the beginning rather than from an emulator save state made with the Japanese version: save states keep the old text.
+
+## Tested, and not tested
+
+Tested in the PCSX2 emulator, from a fresh start: title screen, main menu, option and extras screens, all videos, the Super Sea pachinko machine with its menus, the pause menu pages, and the story from the character screens to the end of the shower room scene, including a story save loaded again after a restart.
+
+**Not tested:**
+
+- the story after that point, the other chapters and the endings
+- pachinko jackpots, and pachinko inside the story
+- most shops and minigames as you reach them in normal play. The test shops were opened with a test tool, not by walking into a shop and holding the button
+- a real PlayStation 2
+
+## Left in Japanese on purpose
+
+- Small or moving street signs and real shop signs in the videos, and the Mawaskes logo
+- The maker's logo, some tiny signs on buildings, small print on a few magazine pages, notices and pamphlets, brush writing on wall hangings, and the real machine's name printed on the pachinko machine
+
+Some staff names in the credits are best guesses, because Japanese names can be read in more than one way.
+
+## Credits
+
+Unofficial and free. The game belongs to its owners. This patch contains no full copy of the game, and you need your own disc to use it. Please don't share the patched `.iso`.
