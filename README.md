@@ -4,6 +4,15 @@ English fan translation for **Pachi Para 14: Kaze to Kumo to Super Umi in Okinaw
 
 **This is an AI translation (AI + MTL).** The text was translated from the Japanese by an AI and no person has checked every line, so expect some mistakes.
 
+| | |
+|---|---|
+| ![Pachinko machine settings](screenshots/1-machine-settings.png) | ![Story scene](screenshots/2-story.png) |
+| ![Pamphlets](screenshots/4-pamphlets.png) | ![Subtitled video](screenshots/5-video.png) |
+
+## Download
+
+Get `PachiPara14-EN-v1.2.xdelta` from the [releases page](https://github.com/jadekitten/pachi-para-14-en/releases/latest).
+
 ## What's translated
 
 - **All text:** story, choices, menus, items, help, name entry and memory card messages (over 23,000 lines).
