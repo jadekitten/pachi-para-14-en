@@ -1,4 +1,4 @@
-# Pachi Para 14 (PS2) - English Translation Patch v1.0
+# Pachi Para 14 (PS2) - English Translation Patch v1.1
 
 English fan translation for **Pachi Para 14: Kaze to Kumo to Super Umi in Okinawa** (パチパラ14 風と雲とスーパー海IN沖縄, PlayStation 2, Irem, `SLPS-25787`): the Super Sea Story in Okinawa pachinko simulator and the story game *Pachi-Pro Chronicles 6: Passion*.
 
@@ -11,7 +11,7 @@ English fan translation for **Pachi Para 14: Kaze to Kumo to Super Umi in Okinaw
 
 ## Download
 
-Get `PachiPara14-EN-v1.0.xdelta` from the [releases page](https://github.com/jadekitten/pachi-para-14-en/releases/latest).
+Get `PachiPara14-EN-v1.1.xdelta` from the [releases page](https://github.com/jadekitten/pachi-para-14-en/releases/latest).
 
 ## What's translated
 
@@ -22,6 +22,17 @@ Get `PachiPara14-EN-v1.0.xdelta` from the [releases page](https://github.com/jad
 - **Name entry** opens on the ABC page. A typed name can have up to 4 letters for each part, as in the original.
 
 The Japanese voices are unchanged.
+
+## New in v1.1
+
+Fixes for problems a player found on a real PlayStation 2, plus others like them:
+
+- The Name, Price, Order and Destination buttons in shops no longer show pieces of the old Japanese.
+- The Yahara High School sign and one train plate are no longer upside down.
+- Lines on the theater script pages no longer overlap.
+- The question when you hand over an item, "Water", some character names and other short texts that were still in Japanese are now in English.
+
+You can carry on from your v1.0 memory card save.
 
 ## Hidden test shops
 
@@ -42,16 +53,16 @@ Your own copy of the Japanese disc as an `.iso`:
 | | Size in bytes | MD5 | SHA-256 |
 |---|---|---|---|
 | Japanese original | 3,712,548,864 | `3772f57c6eb63a065c4455918531c07a` | `15e2c0d0d8bfa35b0828cbf57bfd4519fc170ddfa6c2befe312033e1e99dd319` |
-| After patching | 3,712,548,864 | `83a4a1f8b6b757e19c6a307b1980ca06` | `5db702c39513baac973db3ddd1451c66e8e75fb14383018572148415e53c8693` |
+| After patching | 3,712,548,864 | `7adccd7ee6f0e7137bec804c0693654b` | `d07ab50019192896c1ea31ac8be34ac101e2c1cdcbf5944fa40140d97d0e451f` |
 
 ## How to patch
 
 Keep your original file; the patch makes a new one. You need about 4 GB of free space.
 
-- **With a window:** open [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases), choose the Japanese disc as the original file and `PachiPara14-EN-v1.0.xdelta` as the patch, then apply.
+- **With a window:** open [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases), choose the Japanese disc as the original file and `PachiPara14-EN-v1.1.xdelta` as the patch, then apply.
 - **Command line:**
   ```
-  xdelta3 -d -s "Pachi Para 14 - Kaze to Kumo to Super Umi in Okinawa (Japan).iso" "PachiPara14-EN-v1.0.xdelta" "Pachi Para 14 (English) v1.0.iso"
+  xdelta3 -d -s "Pachi Para 14 - Kaze to Kumo to Super Umi in Okinawa (Japan).iso" "PachiPara14-EN-v1.1.xdelta" "Pachi Para 14 (English) v1.1.iso"
   ```
 
 Start the game from the beginning rather than from an emulator save state made with the Japanese version: save states keep the old text.
@@ -60,12 +71,16 @@ Start the game from the beginning rather than from an emulator save state made w
 
 Tested in the PCSX2 emulator, from a fresh start: title screen, main menu, option and extras screens, all videos, the Super Sea pachinko machine with its menus, the pause menu pages, and the story from the character screens to the end of the shower room scene, including a story save loaded again after a restart.
 
+A player also ran v1.0 on a real PlayStation 2 Slim (with OPL) for about three hours without problems, and won the first pachinko match.
+
+For v1.1, the shop buttons, two of the script pages and the Water item were checked in the emulator. The school sign, the train plate and the hand-over question were not seen in their own scenes.
+
 **Not tested:**
 
-- the story after that point, the other chapters and the endings
-- pachinko jackpots, and pachinko inside the story
+- most of the story after that point, the other chapters and the endings
+- pachinko jackpots, and most of the pachinko inside the story
 - most shops and minigames as you reach them in normal play. The test shops were opened with a test tool, not by walking into a shop and holding the button
-- a real PlayStation 2
+- v1.1 on a real PlayStation 2
 
 ## Left in Japanese on purpose
 
