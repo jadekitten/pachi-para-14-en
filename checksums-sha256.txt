@@ -1,3 +1,3 @@
 15e2c0d0d8bfa35b0828cbf57bfd4519fc170ddfa6c2befe312033e1e99dd319  Pachi Para 14 - Kaze to Kumo to Super Umi in Okinawa (Japan).iso
-afa75716c0431d3fddaae01ac875eaf07f22ad56c1061b22bf66896247a22db4  Pachi Para 14 (English) v1.2.iso
-6c06bc87a58aee4126010914393625b288347d28a91b4c5baaa75e3e9bea71f5  PachiPara14-EN-v1.2.xdelta
+4bf715db4933e37972d7b38c40adea17c4ac7f7516defb910949d39f5e083985  Pachi Para 14 (English) v1.3.iso
+b42d93ba7eb37f4fc0ef025e262c200e136b5f066471d3c4f3174e504cfccc0d  PachiPara14-EN-v1.3.xdelta
