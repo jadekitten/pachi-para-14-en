@@ -1,4 +1,4 @@
-# Pachi Para 14 (PS2) - English Translation Patch v1.3
+# Pachi Para 14 (PS2) - English Translation Patch v1.4
 
 English fan translation for **Pachi Para 14: Kaze to Kumo to Super Umi in Okinawa** (パチパラ14 風と雲とスーパー海IN沖縄, PlayStation 2, Irem, `SLPS-25787`): the Super Sea Story in Okinawa pachinko simulator and the story game *Pachi-Pro Chronicles 6: Passion*.
 
@@ -11,7 +11,7 @@ English fan translation for **Pachi Para 14: Kaze to Kumo to Super Umi in Okinaw
 
 ## Download
 
-Get `PachiPara14-EN-v1.3.xdelta` from the [releases page](https://github.com/jadekitten/pachi-para-14-en/releases/latest).
+Get `PachiPara14-EN-v1.4.xdelta` from the [releases page](https://github.com/jadekitten/pachi-para-14-en/releases/latest).
 
 ## What's translated
 
@@ -22,6 +22,15 @@ Get `PachiPara14-EN-v1.3.xdelta` from the [releases page](https://github.com/jad
 - **Name entry** opens on the ABC page. A typed name can have up to 4 letters for each part, as in the original.
 
 The Japanese voices are unchanged.
+
+## New in v1.4
+
+Five signs that were upside down or mirrored now read the right way:
+
+- the Yamanoue Inn poster on Amakugi Street and the Massage sign on Onuki Street, both reported by a player
+- a "For Rent" sign, a beef skewer sign and a "Traffic" armband, found by checking all the redrawn pictures again for the same mistake
+
+You can carry on from your v1.0, v1.1, v1.2 or v1.3 memory card save.
 
 ## New in v1.3
 
@@ -67,16 +76,16 @@ Your own copy of the Japanese disc as an `.iso`:
 | | Size in bytes | MD5 | SHA-256 |
 |---|---|---|---|
 | Japanese original | 3,712,548,864 | `3772f57c6eb63a065c4455918531c07a` | `15e2c0d0d8bfa35b0828cbf57bfd4519fc170ddfa6c2befe312033e1e99dd319` |
-| After patching | 3,712,548,864 | `1cea9f4ea44b749efa14a3656d045e81` | `4bf715db4933e37972d7b38c40adea17c4ac7f7516defb910949d39f5e083985` |
+| After patching | 3,712,548,864 | `1a77157f9abdab0eaf7ea02b45263c16` | `9691656cb8339f8607f2957e6c76cdf71fd22d63a976d3270a544519129f6fe0` |
 
 ## How to patch
 
 Keep your original file; the patch makes a new one. You need about 4 GB of free space.
 
-- **With a window:** open [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases), choose the Japanese disc as the original file and `PachiPara14-EN-v1.3.xdelta` as the patch, then apply.
+- **With a window:** open [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases), choose the Japanese disc as the original file and `PachiPara14-EN-v1.4.xdelta` as the patch, then apply.
 - **Command line:**
   ```
-  xdelta3 -d -s "Pachi Para 14 - Kaze to Kumo to Super Umi in Okinawa (Japan).iso" "PachiPara14-EN-v1.3.xdelta" "Pachi Para 14 (English) v1.3.iso"
+  xdelta3 -d -s "Pachi Para 14 - Kaze to Kumo to Super Umi in Okinawa (Japan).iso" "PachiPara14-EN-v1.4.xdelta" "Pachi Para 14 (English) v1.4.iso"
   ```
 
 Start the game from the beginning rather than from an emulator save state made with the Japanese version: save states keep the old text.
@@ -91,12 +100,14 @@ For v1.1, the shop buttons, two of the script pages and the Water item were chec
 
 The signs changed in v1.2 and v1.3 were compared with the Japanese pictures, but not seen in their own scenes.
 
+For v1.4, all the redrawn pictures were checked again against the Japanese ones. The Massage sign was seen in its own scene in the emulator. The Yamanoue Inn poster was seen there too, but too blurry to read, so its lettering was checked by placing the finished picture on the wall with the game's own map data. The other three signs were compared with the Japanese pictures only.
+
 **Not tested:**
 
 - most of the story after that point, the other chapters and the endings
 - pachinko jackpots, and most of the pachinko inside the story
 - most shops and minigames as you reach them in normal play. The test shops were opened with a test tool, not by walking into a shop and holding the button
-- v1.3 on a real PlayStation 2
+- v1.4 on a real PlayStation 2
 
 ## Left in Japanese on purpose
 
